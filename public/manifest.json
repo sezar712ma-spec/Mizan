@@ -1,0 +1,20 @@
+{
+  "name": "ميزان - متابعة المصاريف",
+  "short_name": "ميزان",
+  "description": "تابع مصاريفك وخلك دايماً متوازن",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b111e",
+  "theme_color": "#16a085",
+  "orientation": "portrait",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
